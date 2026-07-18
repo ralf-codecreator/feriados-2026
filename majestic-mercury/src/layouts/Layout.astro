@@ -1,0 +1,13 @@
+---
+import '../styles/global.css';
+const { title } = Astro.props;
+---
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+  </head>
+  <body class="bg-gray-100 text-gray-900">
+    <slot />
+  </body>
+</html>
